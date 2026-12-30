@@ -14,6 +14,21 @@
       "at": "2026-12-30T09:30:34.542Z",
       "ok": true,
       "text": "0 item(s) waiting."
+    },
+    "Search notices and posts": {
+      "at": "2026-12-30T09:30:49.391Z",
+      "ok": true,
+      "text": "Off in demo mode."
+    },
+    "Google status": {
+      "at": "2026-12-30T09:30:49.429Z",
+      "ok": true,
+      "text": "Off in demo mode."
+    },
+    "Outside checks": {
+      "at": "2026-12-30T09:30:49.468Z",
+      "ok": true,
+      "text": "Sources and other sites checked."
     }
   },
   "score": 87
