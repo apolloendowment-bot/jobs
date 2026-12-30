@@ -1,14 +1,19 @@
 {
   "steps": {
     "Automatic fixes": {
-      "at": "2026-12-29T09:41:01.990Z",
+      "at": "2026-12-30T09:30:34.592Z",
       "ok": true,
-      "text": "4 fix(es) made."
+      "text": "0 fix(es) made."
     },
     "SEO check": {
-      "at": "2026-12-29T09:41:04.026Z",
+      "at": "2026-12-30T09:30:39.362Z",
       "ok": true,
       "text": "Score 87 of 100 on 13 pages."
+    },
+    "Reminders": {
+      "at": "2026-12-30T09:30:34.542Z",
+      "ok": true,
+      "text": "0 item(s) waiting."
     }
   },
   "score": 87

@@ -1,9 +1,9 @@
 {
- "at": "2026-12-29T09:41:47.458Z",
+ "at": "2026-12-30T09:30:37.275Z",
  "pages": [
   {
    "file": "index.html",
-   "url": "https://example.org/",
+   "url": "https://apolloendowment-bot.github.io/jobs/",
    "title": "Neem Valley College Alumni",
    "slug": "",
    "score": 100,
@@ -140,7 +140,7 @@
   },
   {
    "file": "stories.html",
-   "url": "https://example.org/stories",
+   "url": "https://apolloendowment-bot.github.io/jobs/stories",
    "title": "Alumni stories and news",
    "slug": "",
    "score": 100,
@@ -277,7 +277,7 @@
   },
   {
    "file": "story-asha-menon-water-lab.html",
-   "url": "https://example.org/story-asha-menon-water-lab",
+   "url": "https://apolloendowment-bot.github.io/jobs/story-asha-menon-water-lab",
    "title": "Asha Menon now leads a national water research lab",
    "slug": "asha-menon-water-lab",
    "score": 59,
@@ -420,7 +420,7 @@
   },
   {
    "file": "story-imran-qureshi-school-app.html",
-   "url": "https://example.org/story-imran-qureshi-school-app",
+   "url": "https://apolloendowment-bot.github.io/jobs/story-imran-qureshi-school-app",
    "title": "Imran Qureshi's reading app reaches rural classrooms",
    "slug": "imran-qureshi-school-app",
    "score": 59,
@@ -563,7 +563,7 @@
   },
   {
    "file": "story-library-reading-room.html",
-   "url": "https://example.org/story-library-reading-room",
+   "url": "https://apolloendowment-bot.github.io/jobs/story-library-reading-room",
    "title": "Class of 1996 funds a new library reading room",
    "slug": "library-reading-room",
    "score": 59,
@@ -706,7 +706,7 @@
   },
   {
    "file": "story-leela-thomas-sports-award.html",
-   "url": "https://example.org/story-leela-thomas-sports-award",
+   "url": "https://apolloendowment-bot.github.io/jobs/story-leela-thomas-sports-award",
    "title": "Coach Leela Thomas wins a state sports award",
    "slug": "leela-thomas-sports-award",
    "score": 59,
@@ -849,7 +849,7 @@
   },
   {
    "file": "tests.html",
-   "url": "https://example.org/tests",
+   "url": "https://apolloendowment-bot.github.io/jobs/tests",
    "title": "Practice tests from alumni",
    "slug": "",
    "score": 100,
@@ -986,7 +986,7 @@
   },
   {
    "file": "test-campus-interview-basics.html",
-   "url": "https://example.org/test-campus-interview-basics",
+   "url": "https://apolloendowment-bot.github.io/jobs/test-campus-interview-basics",
    "title": "Interview basics practice test",
    "slug": "",
    "score": 100,
@@ -1123,7 +1123,7 @@
   },
   {
    "file": "funds.html",
-   "url": "https://example.org/funds",
+   "url": "https://apolloendowment-bot.github.io/jobs/funds",
    "title": "Scholarship and endowment funds",
    "slug": "",
    "score": 100,
@@ -1260,7 +1260,7 @@
   },
   {
    "file": "events.html",
-   "url": "https://example.org/events",
+   "url": "https://apolloendowment-bot.github.io/jobs/events",
    "title": "Reunions and alumni events",
    "slug": "",
    "score": 100,
@@ -1397,7 +1397,7 @@
   },
   {
    "file": "connect.html",
-   "url": "https://example.org/connect",
+   "url": "https://apolloendowment-bot.github.io/jobs/connect",
    "title": "Give, mentor or join an event",
    "slug": "",
    "score": 100,
@@ -1534,7 +1534,7 @@
   },
   {
    "file": "author-alumni-office.html",
-   "url": "https://example.org/author-alumni-office",
+   "url": "https://apolloendowment-bot.github.io/jobs/author-alumni-office",
    "title": "Alumni office editors, author",
    "slug": "",
    "score": 100,
@@ -1671,7 +1671,7 @@
   },
   {
    "file": "about.html",
-   "url": "https://example.org/about",
+   "url": "https://apolloendowment-bot.github.io/jobs/about",
    "title": "About this site and how we check news",
    "slug": "",
    "score": 100,
