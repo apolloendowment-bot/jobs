@@ -1,0 +1,83 @@
+name: Alumni agent
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 1,5,9,13,17,21 * * *" # every 4 hours, at 23 minutes past
+  workflow_dispatch:
+    inputs:
+      item: { description: "Item id (leave empty to search now)", required: false }
+      decision: { description: "What to do with it", type: choice, options: [approve, skip], default: skip }
+      headline: { description: "Headline in your own words", required: false }
+      summary: { description: "Summary in your own words", required: false }
+      person: { description: "Alumni name (optional)", required: false }
+      topic: { description: "Main topic (optional)", required: false }
+      class_year: { description: "Class year (optional)", required: false }
+permissions: { contents: write, issues: write, pages: write, id-token: write }
+concurrency: { group: alumni-agent, cancel-in-progress: false }
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.live.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Find news
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.item == '')
+        continue-on-error: true
+        run: node agent/find.mjs
+      - name: Approve or skip
+        if: github.event_name == 'workflow_dispatch' && inputs.item != ''
+        env:
+          ITEM: ${{ inputs.item }}
+          DECISION: ${{ inputs.decision }}
+          HEADLINE: ${{ inputs.headline }}
+          SUMMARY: ${{ inputs.summary }}
+          PERSON: ${{ inputs.person }}
+          CLASS_YEAR: ${{ inputs.class_year }}
+          TOPIC: ${{ inputs.topic }}
+        run: node agent/decide.mjs
+      - run: node agent/remind.mjs
+      - run: node agent/fix.mjs
+      - name: Picture maker
+        continue-on-error: true
+        run: npm install --no-save --no-audit --no-fund --ignore-scripts @resvg/resvg-js@2.6.2
+      - run: node build.mjs
+      - run: node agent/audit.mjs
+      - name: Save changes
+        run: |
+          git config user.name "alumni-agent"
+          git config user.email "alumni-agent@users.noreply.github.com"
+          git add content
+          git diff --cached --quiet || (git commit -m "Alumni agent update" && git push)
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - id: live
+        uses: actions/deploy-pages@v4
+      - name: Notify search engines and queue posts
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        continue-on-error: true
+        run: node agent/announce.mjs
+      - name: Google status and searches
+        continue-on-error: true
+        env: { GOOGLE_SERVICE_KEY: "${{ secrets.GOOGLE_SERVICE_KEY }}" }
+        run: node agent/google.mjs
+      - name: Compare with sources and other sites
+        continue-on-error: true
+        run: node agent/outside.mjs
+      - name: Email the admin
+        if: always()
+        continue-on-error: true
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+        run: node agent/notify.mjs
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "alumni-agent"
+          git config user.email "alumni-agent@users.noreply.github.com"
+          git add content
+          git diff --cached --quiet || (git commit -m "Record agent results" && git pull --rebase && git push)

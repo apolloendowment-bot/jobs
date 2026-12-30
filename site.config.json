@@ -1,0 +1,43 @@
+{
+  "name": "Neem Valley College Alumni",
+  "shortName": "Neem Valley Alumni",
+  "description": "News, funds, scholarships, events and mentoring for the alumni of Neem Valley College.",
+  "url": "",
+  "language": "en-IN",
+  "timeZone": "Asia/Kolkata",
+  "demo": true,
+  "contactEmail": "alumni@example.org",
+  "formAction": "",
+  "googleVerification": "",
+  "bingVerification": "",
+  "indexNowKey": "",
+  "watch": [
+    "Neem Valley College"
+  ],
+  "feeds": [],
+  "heroTitle": "Come back to where it started",
+  "heroText": "Read what classmates are doing, support a student, or join the next reunion.",
+  "newsSearch": true,
+  "bufferChannels": "",
+  "permissionConfirmed": false,
+  "competitors": [],
+  "adsenseClient": "",
+  "searchProperty": "",
+  "holdThin": true,
+  "faq": [
+    {
+      "q": "How do I ask about giving to a fund?",
+      "a": "Use the Get involved form and choose Support a fund. The alumni office replies with payment details."
+    },
+    {
+      "q": "Will my gift be announced?",
+      "a": "Only if you agree. Donation amounts are not published without permission."
+    }
+  ],
+  "adminUser": "",
+  "superadminUser": "",
+  "remindHours": 4,
+  "escalateHours": 24,
+  "autoFix": true,
+  "autoTopic": true
+}
