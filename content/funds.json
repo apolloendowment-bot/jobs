@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "first-in-family",
+    "name": "First in Family Scholarship",
+    "about": "Pays fees and hostel costs for students whose parents did not go to college.",
+    "goal": 2500000,
+    "raised": 1650000,
+    "status": "Applications open until 31 January 2027",
+    "sample": true
+  },
+  {
+    "slug": "library",
+    "name": "Library Fund",
+    "about": "Builds the late-opening reading room and buys course books for loan.",
+    "goal": 1800000,
+    "raised": 1240000,
+    "status": "Reading room work starts in March 2027",
+    "sample": true
+  },
+  {
+    "slug": "endowment",
+    "name": "Neem Valley Endowment",
+    "about": "Invests gifts and spends only part of the yearly return, so support continues for future students.",
+    "goal": 10000000,
+    "raised": 3800000,
+    "status": "Yearly report published each April",
+    "sample": true
+  }
+]

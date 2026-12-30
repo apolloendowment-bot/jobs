@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "bengaluru-meetup",
+    "name": "Bengaluru alumni meetup",
+    "start": "2027-01-23T17:30:00+05:30",
+    "end": "2027-01-23T20:00:00+05:30",
+    "place": "Community hall, Bengaluru",
+    "city": "Bengaluru",
+    "about": "An informal evening for alumni living in and around the city.",
+    "sample": true
+  },
+  {
+    "slug": "annual-reunion",
+    "name": "Annual reunion",
+    "start": "2027-02-13T10:00:00+05:30",
+    "end": "2027-02-13T18:00:00+05:30",
+    "place": "Main courtyard, Neem Valley College",
+    "city": "Neem Valley",
+    "about": "Campus walk, class photographs, lunch and the alumni hockey match.",
+    "sample": true
+  },
+  {
+    "slug": "careers-day",
+    "name": "Careers day with alumni",
+    "start": "2027-03-20T09:30:00+05:30",
+    "end": "2027-03-20T15:30:00+05:30",
+    "place": "Library hall, Neem Valley College",
+    "city": "Neem Valley",
+    "about": "Alumni meet final-year students for short one-to-one career talks.",
+    "sample": true
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "slug": "campus-interview-basics",
+    "title": "Interview basics",
+    "exam": "Career practice",
+    "subject": "Campus interviews",
+    "about": "A short check on how to prepare for a first campus interview.",
+    "story": "",
+    "sample": true,
+    "questions": [
+      {
+        "q": "What should you do first when you do not understand an interview question?",
+        "options": [
+          "Guess and keep talking",
+          "Ask the interviewer to clarify it",
+          "Change the subject"
+        ],
+        "answer": 1,
+        "why": "Asking shows that you listen, and it stops you answering the wrong question."
+      },
+      {
+        "q": "Which answer gives the clearest example of your work?",
+        "options": [
+          "I am a hard worker",
+          "I always do my best",
+          "I rebuilt our lab's booking sheet, and it ended double bookings"
+        ],
+        "answer": 2,
+        "why": "It names a problem, what you did and the result."
+      },
+      {
+        "q": "When is the best time to research the employer?",
+        "options": [
+          "Before the interview",
+          "During the interview",
+          "After the offer"
+        ],
+        "answer": 0,
+        "why": "Research helps you choose examples and ask useful questions."
+      }
+    ]
+  }
+]

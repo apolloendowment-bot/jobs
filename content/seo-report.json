@@ -1,0 +1,1818 @@
+{
+ "at": "2026-12-29T09:41:47.458Z",
+ "pages": [
+  {
+   "file": "index.html",
+   "url": "https://example.org/",
+   "title": "Neem Valley College Alumni",
+   "slug": "",
+   "score": 100,
+   "groups": {
+    "Technical": 100,
+    "Content": 100,
+    "On-page": 100,
+    "Trust": 100,
+    "Speed": 100
+   },
+   "held": false,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": null
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": null
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": null
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": true
+    },
+    {
+     "name": "Not a thin page",
+     "ok": null
+    },
+    {
+     "name": "Original in this site",
+     "ok": null
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": null
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": null
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  },
+  {
+   "file": "stories.html",
+   "url": "https://example.org/stories",
+   "title": "Alumni stories and news",
+   "slug": "",
+   "score": 100,
+   "groups": {
+    "Technical": 100,
+    "Content": 100,
+    "On-page": 100,
+    "Trust": 100,
+    "Speed": 100
+   },
+   "held": false,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": null
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": true
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": null
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": true
+    },
+    {
+     "name": "Not a thin page",
+     "ok": null
+    },
+    {
+     "name": "Original in this site",
+     "ok": null
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": null
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": null
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  },
+  {
+   "file": "story-asha-menon-water-lab.html",
+   "url": "https://example.org/story-asha-menon-water-lab",
+   "title": "Asha Menon now leads a national water research lab",
+   "slug": "asha-menon-water-lab",
+   "score": 59,
+   "groups": {
+    "Technical": 100,
+    "Content": 60,
+    "On-page": 100,
+    "Trust": 67,
+    "Speed": 100
+   },
+   "held": true,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": true
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": true
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": null
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": false,
+     "note": "The page has 69 words. Our own target is 250. Add useful facts, not filler.",
+     "critical": false
+    },
+    {
+     "name": "Not a thin page",
+     "ok": false,
+     "note": "Under 100 words, so the page is kept out of search.",
+     "critical": true
+    },
+    {
+     "name": "Original in this site",
+     "ok": true
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": true
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": false,
+     "note": "No public source is linked.",
+     "critical": false
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  },
+  {
+   "file": "story-imran-qureshi-school-app.html",
+   "url": "https://example.org/story-imran-qureshi-school-app",
+   "title": "Imran Qureshi's reading app reaches rural classrooms",
+   "slug": "imran-qureshi-school-app",
+   "score": 59,
+   "groups": {
+    "Technical": 100,
+    "Content": 60,
+    "On-page": 100,
+    "Trust": 67,
+    "Speed": 100
+   },
+   "held": true,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": true
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": true
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": null
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": false,
+     "note": "The page has 50 words. Our own target is 250. Add useful facts, not filler.",
+     "critical": false
+    },
+    {
+     "name": "Not a thin page",
+     "ok": false,
+     "note": "Under 100 words, so the page is kept out of search.",
+     "critical": true
+    },
+    {
+     "name": "Original in this site",
+     "ok": true
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": true
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": false,
+     "note": "No public source is linked.",
+     "critical": false
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  },
+  {
+   "file": "story-library-reading-room.html",
+   "url": "https://example.org/story-library-reading-room",
+   "title": "Class of 1996 funds a new library reading room",
+   "slug": "library-reading-room",
+   "score": 59,
+   "groups": {
+    "Technical": 100,
+    "Content": 60,
+    "On-page": 100,
+    "Trust": 67,
+    "Speed": 100
+   },
+   "held": true,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": true
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": true
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": null
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": false,
+     "note": "The page has 51 words. Our own target is 250. Add useful facts, not filler.",
+     "critical": false
+    },
+    {
+     "name": "Not a thin page",
+     "ok": false,
+     "note": "Under 100 words, so the page is kept out of search.",
+     "critical": true
+    },
+    {
+     "name": "Original in this site",
+     "ok": true
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": true
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": false,
+     "note": "No public source is linked.",
+     "critical": false
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  },
+  {
+   "file": "story-leela-thomas-sports-award.html",
+   "url": "https://example.org/story-leela-thomas-sports-award",
+   "title": "Coach Leela Thomas wins a state sports award",
+   "slug": "leela-thomas-sports-award",
+   "score": 59,
+   "groups": {
+    "Technical": 100,
+    "Content": 60,
+    "On-page": 100,
+    "Trust": 67,
+    "Speed": 100
+   },
+   "held": true,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": true
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": true
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": null
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": false,
+     "note": "The page has 46 words. Our own target is 250. Add useful facts, not filler.",
+     "critical": false
+    },
+    {
+     "name": "Not a thin page",
+     "ok": false,
+     "note": "Under 100 words, so the page is kept out of search.",
+     "critical": true
+    },
+    {
+     "name": "Original in this site",
+     "ok": true
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": true
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": false,
+     "note": "No public source is linked.",
+     "critical": false
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  },
+  {
+   "file": "tests.html",
+   "url": "https://example.org/tests",
+   "title": "Practice tests from alumni",
+   "slug": "",
+   "score": 100,
+   "groups": {
+    "Technical": 100,
+    "Content": 100,
+    "On-page": 100,
+    "Trust": 100,
+    "Speed": 100
+   },
+   "held": false,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": null
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": true
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": null
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": true
+    },
+    {
+     "name": "Not a thin page",
+     "ok": null
+    },
+    {
+     "name": "Original in this site",
+     "ok": null
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": null
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": null
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  },
+  {
+   "file": "test-campus-interview-basics.html",
+   "url": "https://example.org/test-campus-interview-basics",
+   "title": "Interview basics practice test",
+   "slug": "",
+   "score": 100,
+   "groups": {
+    "Technical": 100,
+    "Content": 100,
+    "On-page": 100,
+    "Trust": 100,
+    "Speed": 100
+   },
+   "held": false,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": null
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": true
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": null
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": true
+    },
+    {
+     "name": "Not a thin page",
+     "ok": null
+    },
+    {
+     "name": "Original in this site",
+     "ok": null
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": null
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": null
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  },
+  {
+   "file": "funds.html",
+   "url": "https://example.org/funds",
+   "title": "Scholarship and endowment funds",
+   "slug": "",
+   "score": 100,
+   "groups": {
+    "Technical": 100,
+    "Content": 100,
+    "On-page": 100,
+    "Trust": 100,
+    "Speed": 100
+   },
+   "held": false,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": null
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": true
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": true
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": true
+    },
+    {
+     "name": "Not a thin page",
+     "ok": null
+    },
+    {
+     "name": "Original in this site",
+     "ok": null
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": null
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": null
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  },
+  {
+   "file": "events.html",
+   "url": "https://example.org/events",
+   "title": "Reunions and alumni events",
+   "slug": "",
+   "score": 100,
+   "groups": {
+    "Technical": 100,
+    "Content": 100,
+    "On-page": 100,
+    "Trust": 100,
+    "Speed": 100
+   },
+   "held": false,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": null
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": true
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": null
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": true
+    },
+    {
+     "name": "Not a thin page",
+     "ok": null
+    },
+    {
+     "name": "Original in this site",
+     "ok": null
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": null
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": null
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  },
+  {
+   "file": "connect.html",
+   "url": "https://example.org/connect",
+   "title": "Give, mentor or join an event",
+   "slug": "",
+   "score": 100,
+   "groups": {
+    "Technical": 100,
+    "Content": 100,
+    "On-page": 100,
+    "Trust": 100,
+    "Speed": 100
+   },
+   "held": false,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": null
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": true
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": null
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": true
+    },
+    {
+     "name": "Not a thin page",
+     "ok": null
+    },
+    {
+     "name": "Original in this site",
+     "ok": null
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": null
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": null
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  },
+  {
+   "file": "author-alumni-office.html",
+   "url": "https://example.org/author-alumni-office",
+   "title": "Alumni office editors, author",
+   "slug": "",
+   "score": 100,
+   "groups": {
+    "Technical": 100,
+    "Content": 100,
+    "On-page": 100,
+    "Trust": 100,
+    "Speed": 100
+   },
+   "held": false,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": null
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": true
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": null
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": true
+    },
+    {
+     "name": "Not a thin page",
+     "ok": null
+    },
+    {
+     "name": "Original in this site",
+     "ok": null
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": null
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": null
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  },
+  {
+   "file": "about.html",
+   "url": "https://example.org/about",
+   "title": "About this site and how we check news",
+   "slug": "",
+   "score": 100,
+   "groups": {
+    "Technical": 100,
+    "Content": 100,
+    "On-page": 100,
+    "Trust": 100,
+    "Speed": 100
+   },
+   "held": false,
+   "checks": [
+    {
+     "name": "Canonical address",
+     "ok": true
+    },
+    {
+     "name": "Schema is valid",
+     "ok": true
+    },
+    {
+     "name": "Article schema",
+     "ok": null
+    },
+    {
+     "name": "Breadcrumb schema",
+     "ok": true
+    },
+    {
+     "name": "FAQ matches the page",
+     "ok": null
+    },
+    {
+     "name": "Links work",
+     "ok": true
+    },
+    {
+     "name": "Page language",
+     "ok": true
+    },
+    {
+     "name": "Enough content",
+     "ok": true
+    },
+    {
+     "name": "Not a thin page",
+     "ok": null
+    },
+    {
+     "name": "Original in this site",
+     "ok": null
+    },
+    {
+     "name": "Different from its source",
+     "ok": null
+    },
+    {
+     "name": "Repeated keywords",
+     "ok": true
+    },
+    {
+     "name": "Repeated paragraphs",
+     "ok": true
+    },
+    {
+     "name": "Title length",
+     "ok": true
+    },
+    {
+     "name": "Title is unique",
+     "ok": true
+    },
+    {
+     "name": "Description length",
+     "ok": true
+    },
+    {
+     "name": "Description is unique",
+     "ok": true
+    },
+    {
+     "name": "One main heading",
+     "ok": true
+    },
+    {
+     "name": "Heading order",
+     "ok": true
+    },
+    {
+     "name": "Main topic is used",
+     "ok": null
+    },
+    {
+     "name": "Internal links",
+     "ok": true
+    },
+    {
+     "name": "Search engines allowed",
+     "ok": null
+    },
+    {
+     "name": "In the sitemap",
+     "ok": null
+    },
+    {
+     "name": "Listed on Google",
+     "ok": null
+    },
+    {
+     "name": "Author or contact",
+     "ok": true
+    },
+    {
+     "name": "Source link",
+     "ok": null
+    },
+    {
+     "name": "Social preview",
+     "ok": true
+    },
+    {
+     "name": "Works on phones",
+     "ok": true
+    },
+    {
+     "name": "Page size",
+     "ok": true
+    },
+    {
+     "name": "Image descriptions",
+     "ok": null
+    }
+   ]
+  }
+ ],
+ "groups": {
+  "Technical": 100,
+  "Content": 88,
+  "On-page": 100,
+  "Trust": 90,
+  "Speed": 100
+ },
+ "score": 87
+}

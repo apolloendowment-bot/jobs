@@ -1,0 +1,74 @@
+[
+  {
+    "at": "2026-12-29T09:41:01.989Z",
+    "slug": "leela-thomas-sports-award",
+    "title": "Coach Leela Thomas wins a state sports award",
+    "field": "keywords",
+    "old": null,
+    "new": {
+      "main": "leela thomas",
+      "related": [
+        "play organised sport",
+        "state sports award",
+        "award for coaching",
+        "training for girls",
+        "looking for alumni"
+      ]
+    },
+    "why": "Chose a main topic from words already in the story"
+  },
+  {
+    "at": "2026-12-29T09:41:01.989Z",
+    "slug": "library-reading-room",
+    "title": "Class of 1996 funds a new library reading room",
+    "field": "keywords",
+    "old": null,
+    "new": {
+      "main": "library reading room",
+      "related": [
+        "thirtieth anniversary gift",
+        "corner for students",
+        "chosen the library",
+        "use screen readers",
+        "late during exam"
+      ]
+    },
+    "why": "Chose a main topic from words already in the story"
+  },
+  {
+    "at": "2026-12-29T09:41:01.988Z",
+    "slug": "imran-qureshi-school-app",
+    "title": "Imran Qureshi's reading app reaches rural classrooms",
+    "field": "keywords",
+    "old": null,
+    "new": {
+      "main": "imran qureshi",
+      "related": [
+        "reading app",
+        "teachers after graduation",
+        "reaches rural classrooms",
+        "computer science project",
+        "primary school teachers"
+      ]
+    },
+    "why": "Chose a main topic from words already in the story"
+  },
+  {
+    "at": "2026-12-29T09:41:01.987Z",
+    "slug": "asha-menon-water-lab",
+    "title": "Asha Menon now leads a national water research lab",
+    "field": "keywords",
+    "old": null,
+    "new": {
+      "main": "water research",
+      "related": [
+        "asha menon",
+        "studied civil engineering",
+        "villages around campus",
+        "groundwater treatment",
+        "research laboratory"
+      ]
+    },
+    "why": "Chose a main topic from words already in the story"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "steps": {
+    "Automatic fixes": {
+      "at": "2026-12-29T09:41:01.990Z",
+      "ok": true,
+      "text": "4 fix(es) made."
+    },
+    "SEO check": {
+      "at": "2026-12-29T09:41:04.026Z",
+      "ok": true,
+      "text": "Score 87 of 100 on 13 pages."
+    }
+  },
+  "score": 87
+}

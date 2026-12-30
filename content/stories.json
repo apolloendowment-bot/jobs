@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "asha-menon-water-lab",
+    "title": "Asha Menon now leads a national water research lab",
+    "person": "Asha Menon",
+    "classYear": 2008,
+    "category": "New position",
+    "date": "2026-12-21",
+    "summary": "The 2008 civil engineering graduate takes charge of a team that tests low-cost ways to clean groundwater.",
+    "body": [
+      "Asha Menon has been appointed director of a water research laboratory, where she will lead work on low-cost groundwater treatment.",
+      "She studied civil engineering at Neem Valley and spent her final year mapping wells in the villages around campus. That project shaped the rest of her career.",
+      "Asha has offered to guide two final-year students next term. Students can ask to be matched through the mentoring form."
+    ],
+    "source": "",
+    "sourceName": "Sample story",
+    "sample": true,
+    "keywords": {
+      "main": "water research",
+      "related": [
+        "asha menon",
+        "studied civil engineering",
+        "villages around campus",
+        "groundwater treatment",
+        "research laboratory"
+      ]
+    }
+  },
+  {
+    "slug": "imran-qureshi-school-app",
+    "title": "Imran Qureshi's reading app reaches rural classrooms",
+    "person": "Imran Qureshi",
+    "classYear": 2014,
+    "category": "Achievement",
+    "date": "2026-12-14",
+    "summary": "A classroom project from 2013 has grown into a reading app that teachers can use without an internet connection.",
+    "body": [
+      "Imran Qureshi has released an offline reading app made with primary school teachers.",
+      "The first version was his computer science project in 2013. He kept testing it with teachers after graduation, and rebuilt it so that it works on older phones.",
+      "He will show the app at the February reunion."
+    ],
+    "source": "",
+    "sourceName": "Sample story",
+    "sample": true,
+    "keywords": {
+      "main": "imran qureshi",
+      "related": [
+        "reading app",
+        "teachers after graduation",
+        "reaches rural classrooms",
+        "computer science project",
+        "primary school teachers"
+      ]
+    }
+  },
+  {
+    "slug": "library-reading-room",
+    "title": "Class of 1996 funds a new library reading room",
+    "person": "",
+    "classYear": 1996,
+    "category": "Fund news",
+    "date": "2026-12-06",
+    "summary": "The room will stay open late during exams and add seats for students who travel in from nearby towns.",
+    "body": [
+      "The class of 1996 has chosen the library reading room as its thirtieth anniversary gift.",
+      "The room will open late during exam weeks. It will have step-free access and a quiet corner for students who use screen readers.",
+      "Other classes can add to the same fund through the Library Fund."
+    ],
+    "source": "",
+    "sourceName": "Sample story",
+    "sample": true,
+    "keywords": {
+      "main": "library reading room",
+      "related": [
+        "thirtieth anniversary gift",
+        "corner for students",
+        "chosen the library",
+        "use screen readers",
+        "late during exam"
+      ]
+    }
+  },
+  {
+    "slug": "leela-thomas-sports-award",
+    "title": "Coach Leela Thomas wins a state sports award",
+    "person": "Leela Thomas",
+    "classYear": 2002,
+    "category": "Achievement",
+    "date": "2026-11-27",
+    "summary": "The former college hockey captain was recognised for training girls from first-generation sporting families.",
+    "body": [
+      "Leela Thomas, captain of the 2001 hockey team, has received a state award for coaching.",
+      "She runs early-morning training for girls who are the first in their families to play organised sport.",
+      "Leela is looking for alumni who can help with travel to away matches."
+    ],
+    "source": "",
+    "sourceName": "Sample story",
+    "sample": true,
+    "keywords": {
+      "main": "leela thomas",
+      "related": [
+        "play organised sport",
+        "state sports award",
+        "award for coaching",
+        "training for girls",
+        "looking for alumni"
+      ]
+    }
+  }
+]
