@@ -1,17 +1,17 @@
 {
   "steps": {
     "Automatic fixes": {
-      "at": "2027-01-01T02:22:23.319Z",
+      "at": "2027-01-01T06:18:32.865Z",
       "ok": true,
       "text": "0 fix(es) made."
     },
     "SEO check": {
-      "at": "2027-01-01T02:22:25.132Z",
+      "at": "2027-01-01T06:18:37.851Z",
       "ok": true,
       "text": "Score 87 of 100 on 13 pages."
     },
     "Reminders": {
-      "at": "2027-01-01T02:22:23.285Z",
+      "at": "2027-01-01T06:18:32.833Z",
       "ok": true,
       "text": "0 item(s) waiting."
     },
@@ -31,9 +31,9 @@
       "text": "Sources and other sites checked."
     },
     "Find news": {
-      "at": "2027-01-01T02:22:23.245Z",
-      "ok": false,
-      "text": "1 of 1 source(s) did not answer. 0 new item(s)."
+      "at": "2027-01-01T06:18:32.795Z",
+      "ok": true,
+      "text": "0 new item(s) from 1 source(s)."
     }
   },
   "score": 87
